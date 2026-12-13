@@ -2,6 +2,12 @@
 
 FieldFleet Planner is a dependency-free C++17 library for routing across a synthetic survey grid. It uses deterministic A* to find a shortest legal route around blocked cells. In the example below, the 2 m grid turns a direct line through a rectangular no-fly zone into a 17.657 m route around its south side.
 
+Watch the planned survey and home routes use the southern corridor around the marked no-fly zone.
+
+![Animated 3D replay of the seed-42 FieldFleet survey: drone 1 fails at 10 seconds, drone 0 takes over three tasks, and both survivors land at 33 seconds with nine of nine cells surveyed.](https://raw.githubusercontent.com/SungHyunC/fieldfleet-scenarios/a0c29b0e31e735e0719d9279e11bb2d7b78dfc53/docs/media/fieldfleet-seed42-replay.webp)
+
+**[Watch the full 1080p replay (MP4)](https://raw.githubusercontent.com/SungHyunC/fieldfleet-scenarios/a0c29b0e31e735e0719d9279e11bb2d7b78dfc53/docs/media/fieldfleet-seed42-replay.mp4)**
+
 ```text
 .........
 .........
